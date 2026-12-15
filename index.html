@@ -177,7 +177,6 @@ main{margin-left:var(--rail)}
 .intro.pulse .w{white-space:nowrap}
 </style>
 <p class="intro" id="pulseText">I design interfaces, then build them myself. Shopify themes, storefronts and responsive pages, shipped by someone who also runs teams and deadlines.</p>
-  <p class="intro2">Also an aspiring full-stack developer on a journey of a thousand steps. Start here, and see how far I've come.</p>
   <a class="btn" href="#work">Explore my work <span aria-hidden="true">↗</span></a>
   <div class="stats">
    <div><b>3</b><span>Projects built</span></div>
@@ -813,7 +812,7 @@ new IntersectionObserver(es=>{if(es[0].isIntersecting)decrypt()},{threshold:.6})
 
 /* hero paragraph: radial pulse that decrypts, then swaps between two lines */
 (()=>{const el=document.getElementById('pulseText');if(!el)return;
- const T=[el.textContent.trim(),"I'm also an aspiring full-stack developer on a journey of a thousand steps. Start here, and see how far I've come."];
+ const T=[el.textContent.trim(),"Also an aspiring full-stack developer on a journey of a thousand steps. Start here, and see how far I've come."];
  if(!document.documentElement.classList.contains('js'))return;
  el.setAttribute('aria-label',T.join(' '));el.classList.add('pulse');
  const G='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz0123456789#$%&*+=<>/';
@@ -822,11 +821,14 @@ new IntersectionObserver(es=>{if(es[0].isIntersecting)decrypt()},{threshold:.6})
   cs=[...el.querySelectorAll('.c')].map(n=>({n,ch:n.textContent,d:0}));measure()};
  const measure=()=>{const r=el.getBoundingClientRect(),cx=r.width/2,cy=r.height/2;let mx=0;cs.forEach(o=>{const b=o.n.getBoundingClientRect();const x=b.left-r.left+b.width/2-cx,y=(b.top-r.top+b.height/2-cy)*2.2;o.d=Math.hypot(x,y);mx=Math.max(mx,o.d)});maxD=mx||1};
  /* reserve the taller of the two lines so the page never jumps */
- T.length=1;el.setAttribute('aria-label',T[0]);
- const lockH=()=>{build(T[idx])};
+ el.setAttribute('aria-label',T[0]);
+ /* reserve the taller of the two lines so nothing below moves when it swaps */
+ const lockH=()=>{el.style.minHeight='';let h=0;T.forEach(t=>{el.textContent=t;h=Math.max(h,el.getBoundingClientRect().height)});el.style.minHeight=Math.ceil(h)+'px';build(T[idx])};
  lockH();addEventListener('resize',lockH);document.fonts&&document.fonts.ready.then(lockH);
- const DUR=1900,BAND=0.16,PULSES=2,GAP=2600,ONCE=true; /* decrypt once on load, then hold still */
- let t0=performance.now(),phase=0,on=true,raf=0;
+ const DUR=1900,BAND=0.16,PULSES=2,GAP=2600,ONCE=true,SWAP=5*60*1000; /* decrypt on load, hold still, swap lines every 5 minutes */
+ let t0=performance.now(),phase=0,on=true,raf=0,timer=0,due=false;
+ const swap=()=>{timer=0;if(!on){due=true;return}due=false;idx=1-idx;build(T[idx]);el.setAttribute('aria-label',T[idx]);phase=0;t0=performance.now();if(!raf)raf=requestAnimationFrame(frame)};
+ const schedule=()=>{if(!timer)timer=setTimeout(swap,SWAP)};
  const frame=now=>{raf=0;if(!on)return;
   const e=now-t0,p=e/DUR,decrypt=phase===0;
   cs.forEach(o=>{const k=p*(1+BAND*2)-BAND-o.d/maxD,n=o.n;
@@ -834,10 +836,10 @@ new IntersectionObserver(es=>{if(es[0].isIntersecting)decrypt()},{threshold:.6})
    if(Math.abs(k)<BAND*0.45){n.className='c hot';n.textContent=Math.random()<.6?G[Math.random()*G.length|0]:o.ch}
    else if(Math.abs(k)<BAND){n.className='c warm';n.textContent=o.ch}
    else if(n.className!=='c'){n.className='c';n.textContent=o.ch}});
-  if(ONCE&&e>DUR+200){cs.forEach(o=>{o.n.className='c';o.n.textContent=o.ch});return}
+  if(ONCE&&e>DUR+200){cs.forEach(o=>{o.n.className='c';o.n.textContent=o.ch});schedule();return}
   if(e>DUR+GAP){phase++;t0=now;if(phase>=PULSES){phase=0;idx=1-idx;build(T[idx])}}
   raf=requestAnimationFrame(frame)};
- new IntersectionObserver(es=>{on=es[0].isIntersecting;if(on&&!raf)raf=requestAnimationFrame(frame)},{threshold:0}).observe(el);
+ new IntersectionObserver(es=>{on=es[0].isIntersecting;if(on&&due)swap();else if(on&&!raf)raf=requestAnimationFrame(frame)},{threshold:0}).observe(el);
  document.addEventListener('visibilitychange',()=>{on=!document.hidden;if(on&&!raf)raf=requestAnimationFrame(frame)});
 })();
 
