@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wholesale storefront case study · Cordell Phillip</title>
+<meta name="description" content="Product design case study: a wholesale store where anyone can browse but only approved buyers see prices.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141311);--ink:light-dark(#16130e,#f4efe6);--mute:light-dark(#5d574c,#b5ad9f);--line:light-dark(#ddd8ce,#39352e);--orange:#ff5533;--lime:#b9f23c;--yellow:#ffc933;--dark:#16130e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,42px)}h3{font-size:clamp(22px,2.6vw,29px)}
+p{margin:0;max-width:66ch}img{display:block;width:100%;height:auto}figure{margin:0}
+figcaption{font-size:14px;color:var(--mute);margin-top:10px;line-height:1.45}
+.in{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,44px)}
+section{padding:clamp(56px,8vw,100px) 0 0}
+a{color:inherit}a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.frame{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.tag{display:inline-block;font-weight:700;font-size:14px;padding:3px 11px;border-radius:99px;background:var(--yellow);color:var(--dark);margin-bottom:10px}
+.tag.new{background:var(--lime)}
+</style></head><body>
+
+<style>
+.hero{background:var(--orange);color:var(--dark);padding:clamp(36px,5vw,64px) 0 0}
+.hero h1{font-size:clamp(34px,5.4vw,60px);max-width:17ch}
+.hero .lead{font-size:clamp(17px,1.7vw,20px);margin-top:18px;max-width:58ch}
+.facts{display:flex;flex-wrap:wrap;gap:14px 40px;margin:26px 0 clamp(28px,4vw,44px);padding:0}
+.facts dt{font-size:14px}.facts dd{margin:0;font-weight:700}
+.back{display:inline-block;font-weight:700;text-decoration:none;margin-bottom:22px;padding:10px 0}.back:hover{text-decoration:underline}
+.hero .shot{border-radius:16px 16px 0 0;overflow:hidden;background:#fff}
+</style>
+<header class="hero"><div class="in">
+<a class="back" href="../">← Cordell Phillip</a>
+<h1>Keeping prices private on a store anyone can browse</h1>
+<p class="lead">A New York food distributor wanted online ordering, but was worried competitors would copy his prices. I designed and built a wholesale store where anyone can see the products and only approved buyers see what they cost.</p>
+<dl class="facts"><div><dt>My role</dt><dd>Sole designer and developer</dd></div><div><dt>Client</dt><dd>Wholesale distributor (name kept private)</dd></div><div><dt>Built with</dt><dd>Shopify, Liquid, CSS, JavaScript</dd></div><div><dt>Status</dt><dd>Live, 2026</dd></div></dl>
+<div class="shot"><img src="img/home-desktop.webp" width="1488" height="640" alt="Store home page on desktop: the headline Fresh supply for your business, surrounded by photos of meat, lettuce, lemons, tomatoes and cleaning supplies"></div>
+</div></header>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px 56px;margin-top:28px}
+.who h3{font-size:20px;margin-bottom:8px}.who ul{margin:0;padding-left:20px}.who li{margin:6px 0}
+</style>
+<section><div class="in">
+<h2>The problem</h2>
+<div class="two">
+<p>The distributor sells produce, meat, dairy and cleaning supplies by the case. His customers reorder many of the same items, and different customers can pay different prices. A normal online store would show those prices to everyone, including competitors.</p>
+<p>Hiding the whole store would protect the prices, but a new buyer would have no way to see what he sells. The design had to protect the owner without turning away the next customer.</p>
+</div>
+</div></section>
+
+<section><div class="in">
+<h2>Who decided what</h2>
+<div class="two who">
+<div><h3>The client set the rules</h3><ul><li>Competitors must not see prices</li><li>He approves every new account himself</li><li>Which products and categories he sells</li></ul></div>
+<div><h3>I made the design decisions</h3><ul><li>Where the lock appears and what it says</li><li>Home page layout, colors, type and product imagery</li><li>How buyers browse, reorder and apply for an account</li><li>How every screen works on a phone</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.dec{padding-top:clamp(48px,6vw,76px)}
+.dec .txt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px 56px;margin-bottom:28px}
+.dec .txt p+p{margin-top:12px}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+@media(max-width:760px){.ba.wide{grid-template-columns:1fr}}
+.phones .frame{border-radius:24px}.phones{max-width:720px;gap:clamp(14px,4vw,48px)}
+.measure{background:var(--lime);color:var(--dark);border-radius:14px;padding:22px 24px;margin-top:24px;max-width:720px}
+.measure b{font:700 clamp(34px,5vw,48px)/1 'Space Grotesk',sans-serif;display:block;margin-bottom:6px}
+</style>
+<section><div class="in">
+<h2>Four decisions that shaped the store</h2>
+
+<article class="dec">
+<div class="txt"><h3>Lock the price, not the product</h3><div>
+<p>My first version worked like a regular shop, with a price and an Add to cart button on every item. That would have shown competitors exactly what the client wanted hidden.</p>
+<p>I kept the products open and replaced each price with a "Members only" lock. New buyers can still see the range, and the lock tells them why a price is missing.</p>
+<p><strong>The trade-off:</strong> a new buyer can't order right away. The account form had to be easy to find and quick to fill in.</p></div></div>
+<div class="ba wide">
+<figure><span class="tag">First version</span><div class="frame"><img src="img/products-before.webp" width="1770" height="698" loading="lazy" alt="First version: four product cards, each with a visible price and an Add to cart button"></div><figcaption>Prices were open to everyone. The amounts shown are samples.</figcaption></figure>
+<figure><span class="tag new">Final version</span><div class="frame"><img src="img/products-after.webp" width="950" height="360" loading="lazy" alt="Final version: product cards with a lock icon, the words Members only and a Shop button"></div><figcaption>The price is replaced by a lock until the account is approved.</figcaption></figure>
+</div>
+</article>
+
+<article class="dec">
+<div class="txt"><h3>Fit more categories into less scrolling</h3><div>
+<p>The first version stacked three category cards on a phone. As the catalog grew, the same layout would have pushed the products far down the page.</p>
+<p>I changed the stack to a row that moves sideways. Part of the next card always shows, and arrow buttons sit underneath, so it's clear there is more to see.</p>
+<p><strong>The trade-off:</strong> later categories are hidden until you swipe. They are also listed in the All Products menu.</p></div></div>
+<div class="ba phones">
+<figure><span class="tag">First version</span><div class="frame"><img src="img/categories-before.webp" width="780" height="2526" loading="lazy" alt="First version on a phone: three large category cards stacked vertically"></div><figcaption>3 categories, 1,263 px tall</figcaption></figure>
+<figure><span class="tag new">Final design</span><div class="frame"><img src="img/categories-after.webp" width="780" height="1358" loading="lazy" alt="Final design on a phone: one category card with the edge of the next visible and arrow buttons below"></div><figcaption>10 categories, 679 px tall</figcaption></figure>
+</div>
+<div class="measure"><b>46% shorter</b>The category section takes about half the scrolling on a phone and holds seven more categories. I measured both design versions on a 390 px wide screen.</div>
+</article>
+
+<article class="dec">
+<div class="txt"><h3>Design for the reorder, not the first visit</h3><div>
+<p>The first version had a "Popular this week" section. That suits a shopper looking for ideas, but these buyers restock the same items.</p>
+<p>I renamed it "Essential Products", described it as the items you reorder most, and doubled it from four products to eight across meat, produce, dairy and supplies.</p></div></div>
+<div class="ba phones">
+<figure><div class="frame"><img src="img/phone-home.webp" width="304" height="660" loading="lazy" alt="Phone home screen with the headline, a Shop Products button and an Open an account button"></div><figcaption>The home screen offers both paths: shop or open an account.</figcaption></figure>
+<figure><div class="frame"><img src="img/phone-products.webp" width="303" height="660" loading="lazy" alt="Phone screen of the Essential Products section with locked prices"></div><figcaption>Essential Products on a phone, with the same lock.</figcaption></figure>
+</div>
+</article>
+
+<article class="dec">
+<div class="txt"><h3>Ask only what the owner needs to say yes</h3><div>
+<p>The owner reviews every application, so the form collects what helps him decide: the business, a contact, the delivery address, and what they buy and how often.</p>
+<p>It opens over the page, so buyers keep their place. When the pop-up failed during my testing, I added a standard form behind it so an application still goes through.</p></div></div>
+<figure style="max-width:860px"><div class="frame"><img src="img/apply.webp" width="746" height="450" loading="lazy" alt="Open an account pop-up with fields for business name, your name, email, phone, delivery address, and what you buy and how often"></div><figcaption>The account application. Existing buyers can switch to log in from the same window.</figcaption></figure>
+</article>
+</div></section>
+
+<style>
+.flow{background:var(--yellow);color:var(--dark);margin-top:clamp(64px,9vw,110px);padding:clamp(44px,6vw,76px) 0}
+.flow ol{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:30px}
+.flow li{background:#fff;border-radius:14px;padding:18px;position:relative;line-height:1.4;font-size:16px}
+.flow li b{display:block;font:700 18px/1.2 'Space Grotesk',sans-serif;margin-bottom:6px}
+.flow li+li::before{content:"→";position:absolute;left:-25px;top:50%;transform:translateY(-50%);font-weight:700;font-size:20px;color:var(--dark)}
+.flow li.own{background:var(--dark);color:#fff}
+.flow p{margin-top:22px}
+@media(max-width:900px){.flow ol{grid-template-columns:1fr}.flow li+li::before{content:"↓";left:50%;top:-29px;transform:translateX(-50%)}}
+</style>
+<section class="flow"><div class="in">
+<h2>From visitor to approved buyer</h2>
+<ol><li><b>Browse</b>Anyone can see products and categories.</li><li><b>Meet the lock</b>"Members only" explains the missing price.</li><li><b>Apply</b>One short form, on the same page.</li><li class="own"><b>Owner reviews</b>He approves the account himself.</li><li><b>Order</b>Prices and checkout unlock after login.</li></ol>
+<p>An applicant who isn't approved can still browse, but never sees a price.</p>
+</div></section>
+
+<style>
+.fix{width:100%;border-collapse:collapse;margin-top:26px}.fix th{text-align:left;font-size:15px;color:var(--mute);padding:0 24px 10px 0}
+.fix td{border-top:1px solid var(--line);padding:16px 24px 16px 0;vertical-align:top}.fix td:first-child{width:40%;font-weight:700}
+@media(max-width:600px){.fix thead{display:none}.fix td{display:block;width:auto!important;padding:14px 0 0}.fix td+td{border:0;padding:4px 0 14px}}
+</style>
+<section><div class="in">
+<h2>Problems I found while building</h2>
+<table class="fix"><thead><tr><th>What went wrong</th><th>What I changed</th></tr></thead><tbody>
+<tr><td>The header wrapped onto extra lines on small phones</td><td>Cut the menu down and swapped the account text for an icon after login</td></tr>
+<tr><td>Some product cards showed no price even after login</td><td>Linked each card to its live product so the right price loads</td></tr>
+<tr><td>Buyers had no way to ask for a delivery day</td><td>Added a requested delivery date to the cart that carries onto the order</td></tr>
+</tbody></table>
+</div></section>
+
+<style>
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:28px 0 30px}
+.nums b{font:700 clamp(38px,6vw,68px)/1 'Space Grotesk',sans-serif;display:block;margin-bottom:8px}
+@media(max-width:640px){.nums{grid-template-columns:1fr}}
+.next{margin:14px 0 0;padding-left:20px}.next li{margin:8px 0}
+footer{background:var(--dark);color:#f4efe6;margin-top:clamp(64px,9vw,110px);padding:40px 0}footer .in{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between}
+</style>
+<section><div class="in">
+<h2>Results</h2>
+<div class="nums"><div><b>0</b>prices visible before an account is approved</div><div><b>1,300+</b>products to browse, search and sort</div><div><b>46%</b>less scrolling to pass the categories on a phone</div></div>
+<p>The store is live on its own domain. I also wrote a staff guide, so the team can approve accounts and manage orders without a developer.</p>
+<div class="two">
+<div><h3>What I don't know yet</h3><p style="margin-top:12px">These results show that the design does its job. They don't show how buyers behave. I don't have order or sign-up data to share yet.</p></div>
+<div><h3>What I'd do next</h3><ul class="next"><li>Watch three buyers apply for an account and reorder on their own phones</li><li>Track how many people who meet the lock go on to apply</li><li>Track how many approved buyers reorder within 30 days</li></ul></div>
+</div>
+</div></section>
+
+<footer><div class="in"><span>Cordell Phillip, product designer</span><a href="../">See more work</a></div></footer>
+</body></html>
