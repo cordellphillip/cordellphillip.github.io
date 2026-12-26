@@ -858,9 +858,9 @@ new IntersectionObserver(es=>{if(es[0].isIntersecting)decrypt()},{threshold:.6})
 main,.top{margin-left:0}
 .lede{margin-top:30px;font:500 clamp(20px,2.4vw,26px)/1.35 var(--disp);color:var(--ink);max-width:24ch}
 .lede em{font-size:1.12em}
-.badge.focus{max-width:250px;padding:14px 16px}
+.badge.focus{max-width:none;width:min(100%,400px);padding:14px 18px}
 .badge.focus b{font:600 15px/1.4 var(--disp)}
-@media (max-width:900px){.badge.focus{max-width:200px}.badge.focus b{font-size:13.5px}.badge.b1{top:12%;bottom:auto}}
+@media (max-width:900px){.badge.focus{width:min(104%,330px);right:-8%}.badge.focus b{font-size:13.5px}.badge.b1{top:12%;bottom:auto}}
 @media (min-width:1101px){.top nav{position:absolute;left:50%;transform:translateX(-50%)}}
 @media (min-width:1101px) and (max-width:1279px){.top nav{gap:10px}.top nav a{padding:0 5px}}
 </style>
