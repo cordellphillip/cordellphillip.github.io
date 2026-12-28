@@ -281,7 +281,7 @@ main{margin-left:var(--rail)}
 :root{--lift:92vh}
 @media (max-width:760px){:root{--lift:80vh}}
 .scard{position:sticky;background:#141310;border:1.5px solid #34302A;border-radius:clamp(24px,3vw,40px);padding:clamp(20px,2.6vw,36px);box-shadow:0 -20px 60px rgba(0,0,0,.55);transform-origin:50% 0;will-change:transform}
-.scard:nth-child(1){top:90px}.scard:nth-child(2){top:114px}.scard:nth-child(3){top:138px}
+.scard:nth-child(1){top:90px}.scard:nth-child(2){top:114px}.scard:nth-child(3){top:138px}.scard:nth-child(4){top:162px}
 .shead{display:flex;align-items:center;gap:clamp(12px,2vw,24px);flex-wrap:wrap}
 .num{font:800 clamp(40px,5vw,72px)/1 'Unbounded',var(--disp);color:var(--ink);letter-spacing:-.04em}
 .shead .ttl{flex:1;min-width:0}
@@ -349,7 +349,15 @@ button.ghost{background:none;cursor:pointer;font:600 13px var(--mono);text-trans
    <div class="sdesc"><dl class="cs"><div><dt>Problem</dt><dd>A NYC food distributor needed online ordering without exposing its prices to competitors.</dd></div><div><dt>What I did</dt><dd>Designed and built a phone-first Shopify store where anyone can browse, but prices stay locked until the owner approves each buyer.</dd></div><div><dt>Result</dt><dd>Live for the client: no prices shown before approval, and the category section is <b>46%</b> shorter on phones while holding 7 more categories. <a href="wholesale/">Read the before and after →</a></dd></div></dl><div class="tags2"><span>Shopify</span><span>Liquid</span><span>CSS</span><span>B2B setup</span></div></div>
   </article>
   <article class="scard">
-   <div class="shead"><span class="num">02</span><div class="ttl"><small>UX case study</small><b>Crew scheduling app <em class="wip">In progress</em></b></div><div class="acts"><button type="button" class="ghost" data-open="9">View wireframe ↗</button></div></div>
+   <div class="shead"><span class="num">02</span><div class="ttl"><small>Concept · Hiring product</small><b>EarnBrief <em class="wip">Prototype</em></b></div><div class="acts"><a class="ghost" href="earnbrief/">Read case study →</a><button type="button" class="ghost" data-open="10">View dashboard ↗</button></div></div>
+   <div class="panes">
+    <button type="button" class="pane real wide" data-i="11" aria-label="Enlarge: EarnBrief listing on a phone"><img src="assets/earnbrief-phone-listing.jpg" alt="" style="object-position:0 75%" loading="lazy" decoding="async"></button>
+    <button type="button" class="pane real wide" data-i="10" aria-label="Enlarge: EarnBrief dashboard"><img src="assets/earnbrief-home.jpg" alt="" loading="lazy" decoding="async"></button>
+   </div>
+   <div class="sdesc"><dl class="cs"><div><dt>Problem</dt><dd>Hiring tests often ask for free work, and a résumé can't show how someone works.</dd></div><div><dt>What I did</dt><dd>Designed a prototype for short, paid work trials, with the terms agreed first and no screen tracking.</dd></div><div><dt>Next</dt><dd>Talking to founders and candidates. It hasn't been tested with real users yet. <a href="earnbrief/">See the decisions →</a></dd></div></dl><div class="tags2"><span>Product design</span><span>UX writing</span><span>Prototype</span><span>HTML / CSS / JS</span></div></div>
+  </article>
+  <article class="scard">
+   <div class="shead"><span class="num">03</span><div class="ttl"><small>UX case study</small><b>Crew scheduling app <em class="wip">In progress</em></b></div><div class="acts"><button type="button" class="ghost" data-open="9">View wireframe ↗</button></div></div>
    <div class="panes">
     <button type="button" class="pane real wire" data-i="9" aria-label="Enlarge: Annotated desktop and mobile wireframes"><img src="assets/figma-annotated.jpg" alt="" loading="lazy" decoding="async"></button>
     <button type="button" class="pane real wide" data-i="8" aria-label="Enlarge: Wireframe in Figma with layers"><img src="assets/figma-wireframe.jpg" alt="" loading="lazy" decoding="async"></button>
@@ -357,7 +365,7 @@ button.ghost{background:none;cursor:pointer;font:600 13px var(--mono);text-trans
    <div class="sdesc"><dl class="cs"><div><dt>Problem</dt><dd>Field crews get scheduled through scattered texts and calls, which causes missed updates and wasted trips.</dd></div><div><dt>What I'm doing</dt><dd>Interviewing crews, mapping their flows and wireframing a dashboard with change alerts and conflict warnings.</dd></div><div><dt>Next</dt><dd>High-fidelity screens and a clickable Figma prototype.</dd></div></dl><div class="tags2"><span>UX research</span><span>Figma</span><span>Design system</span><span>Prototype</span></div></div>
   </article>
   <article class="scard">
-   <div class="shead"><span class="num">03</span><div class="ttl"><small>Personal · Shopify theme</small><b>Ovra Studio</b></div><div class="acts"><button type="button" class="ghost" data-open="0">▶ Watch walkthrough</button><a class="ghost" href="https://github.com/cordellphillip/ovra-shopify-theme" target="_blank" rel="noopener">View code ↗</a></div></div>
+   <div class="shead"><span class="num">04</span><div class="ttl"><small>Personal · Shopify theme</small><b>Ovra Studio</b></div><div class="acts"><button type="button" class="ghost" data-open="0">▶ Watch walkthrough</button><a class="ghost" href="https://github.com/cordellphillip/ovra-shopify-theme" target="_blank" rel="noopener">View code ↗</a></div></div>
    <div class="panes">
     <button type="button" class="pane real" data-i="4" aria-label="Enlarge: Ovra Flame Hoodie hero"><img src="assets/ovra-hero.jpg" alt="" loading="lazy" decoding="async"></button>
     <button type="button" class="pane real" data-i="0" aria-label="Enlarge: Ovra highlight reel"><video src="assets/ovra-prev.mp4" poster="assets/ovra-prev.jpg" muted loop playsinline preload="metadata" data-pv></video><span class="badge">● Playing</span></button>
@@ -405,8 +413,7 @@ button.ghost{background:none;cursor:pointer;font:600 13px var(--mono);text-trans
     <div class="srow"><div class="ln">  <span class="cm">// 01 — Front-end development</span></div><div class="ln">  <span class="p">frontEnd</span>: {</div><div class="ln">    <span class="p">builds</span>: [<span class="s">'responsive pages'</span>, <span class="s">'HTML'</span>, <span class="s">'CSS'</span>, <span class="s">'JavaScript'</span>],</div><div class="ln">    <span class="p">worksOn</span>: <span class="s">'every screen, phone to wide monitor'</span>,</div><div class="ln">    <span class="p">accessible</span>: <span class="b">true</span></div><div class="ln">  },</div></div>
     <div class="srow"><div class="ln">  <span class="cm">// 02 — Shopify themes &amp; stores</span></div><div class="ln">  <span class="p">shopify</span>: {</div><div class="ln">    <span class="p">builds</span>: [<span class="s">'Liquid sections'</span>, <span class="s">'themes'</span>, <span class="s">'B2B stores'</span>],</div><div class="ln">    <span class="p">merchants</span>: <span class="s">'brand it without touching code'</span>,</div><div class="ln">    <span class="p">partner</span>: <span class="b">true</span></div><div class="ln">  },</div></div>
     <div class="srow"><div class="ln">  <span class="cm">// 03 — UI / UX design</span></div><div class="ln">  <span class="p">design</span>: {</div><div class="ln">    <span class="p">tools</span>: [<span class="s">'Figma'</span>, <span class="s">'Adobe XD'</span>],</div><div class="ln">    <span class="p">process</span>: [<span class="s">'research'</span>, <span class="s">'wireframes'</span>, <span class="s">'prototypes'</span>, <span class="s">'polished UI'</span>]</div><div class="ln">  },</div></div>
-    <div class="srow"><div class="ln">  <span class="cm">// 04 — Project management</span></div><div class="ln">  <span class="p">management</span>: {</div><div class="ln">    <span class="p">handles</span>: [<span class="s">'scoping'</span>, <span class="s">'scheduling'</span>, <span class="s">'hiring'</span>],</div><div class="ln">    <span class="p">keeps</span>: <span class="s">'clients and teams on track to launch'</span></div><div class="ln">  },</div></div>
-    <div class="srow"><div class="ln">  <span class="cm">// 05 — Video &amp; content</span></div><div class="ln">  <span class="p">content</span>: {</div><div class="ln">    <span class="p">makes</span>: [<span class="s">'scripts'</span>, <span class="s">'filming'</span>, <span class="s">'editing'</span>],</div><div class="ln">    <span class="p">channel</span>: <span class="s">'YouTube · 350+ subscribers'</span></div><div class="ln">  },</div></div>
+    <div class="srow"><div class="ln">  <span class="cm">// 04 — Video &amp; content</span></div><div class="ln">  <span class="p">content</span>: {</div><div class="ln">    <span class="p">makes</span>: [<span class="s">'scripts'</span>, <span class="s">'filming'</span>, <span class="s">'editing'</span>],</div><div class="ln">    <span class="p">channel</span>: <span class="s">'YouTube · 350+ subscribers'</span></div><div class="ln">  },</div></div>
     <div class="ln">};</div>
     <div class="ln"><span class="p">you</span>.<span class="f">hire</span>(<span class="f">cordell</span>);<span class="caret"></span></div>
    </div>
@@ -472,33 +479,63 @@ button.ghost{background:none;cursor:pointer;font:600 13px var(--mono);text-trans
  </div>
 </section>
 
-<!-- ============ journey (horizontal scroll) ============ -->
+<!-- ============ journey (a line drawn by scroll, one card at a time) ============ -->
 <style>
-.hz{position:relative}
-.hz .pin{position:sticky;top:0;height:calc(100vh / var(--z,1));overflow:hidden;display:flex;flex-direction:column;justify-content:flex-start;gap:clamp(18px,2.6vh,34px);padding-top:calc(68px + clamp(28px,5vh,64px));box-sizing:border-box}
-.hz .head{padding:0 clamp(16px,5vw,80px);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
-.hz .mega{font-size:clamp(44px,6.4vw,110px)}
-.hz .head p{max-width:34ch;color:var(--muted)}
-.jtrack{display:flex;gap:clamp(16px,2vw,28px);padding:0 clamp(16px,5vw,80px);width:max-content;will-change:transform}
-.chap{width:clamp(280px,30vw,440px);flex:none;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(22px,2.4vw,34px);display:flex;flex-direction:column;gap:14px;min-height:clamp(260px,42vh,480px);position:relative;overflow:hidden}
-.chap .yr{font:800 clamp(52px,5.6vw,88px)/.9 'Unbounded',var(--disp);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px rgba(242,182,64,.75)}
-.chap .k{font:500 12px var(--mono);color:var(--teal);text-transform:uppercase;letter-spacing:.1em}
-.chap h3{font:700 clamp(22px,2vw,28px) var(--disp)}
-.chap p{color:var(--body);font-size:15.5px}
-.chap.now{background:linear-gradient(160deg,rgba(242,182,64,.18),var(--card) 60%);border-color:rgba(242,182,64,.5)}
-.chap.now .yr{color:var(--gold);-webkit-text-stroke:0}
-.prog{margin:0 clamp(16px,5vw,80px);height:3px;background:var(--line);border-radius:2px;overflow:hidden}
-.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--teal))}
-@media (max-width:760px){.hz{height:auto!important}.hz .pin{position:static;height:auto;padding:var(--sec) 0}.jtrack{width:auto;flex-direction:column;transform:none!important}.chap{width:auto;min-height:0}.prog{display:none}}
+.lw{position:relative}
+.lw .hold{position:relative;overflow:clip;padding:var(--sec) 0}
+.lw .lin{position:relative;max-width:1480px;margin:0 auto;padding:0 clamp(16px,4vw,64px);width:100%;box-sizing:border-box}
+.lw .head{text-align:center}
+.lw .mega{font-size:clamp(40px,5.6vw,92px)}
+.lw .head p{margin:14px auto 0;max-width:52ch;color:var(--muted);text-wrap:balance}
+.lw svg.path{position:absolute;inset:0;pointer-events:none;overflow:visible}
+.lw .path path{fill:none;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
+.lw .path .a{stroke:var(--line);stroke-width:2}
+.lw .path .b{stroke:var(--gold);filter:drop-shadow(0 0 10px rgba(242,182,64,.45))}
+.jl{list-style:none;margin:clamp(40px,5vw,64px) auto 0;padding:0;display:grid;gap:30px;max-width:640px}
+.jl li{position:relative;padding-left:82px}
+.jl .ji{position:absolute;left:0;top:0;width:62px;height:62px;border-radius:20px;display:grid;place-items:center;background:#24211B;border:1px solid #3A352C;color:var(--gold);box-shadow:0 12px 28px rgba(0,0,0,.45);box-sizing:border-box}
+.jl .ji svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.jl .nd{position:absolute;left:19px;top:62px;width:24px;height:12px;border-radius:0 0 12px 12px;background:var(--gold)}
+.jc{position:relative;height:100%;box-sizing:border-box;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:20px;display:flex;flex-direction:column;align-items:flex-start;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.jc .y{font:700 13px var(--mono);color:var(--gold);background:rgba(242,182,64,.13);border-radius:99px;padding:5px 11px;margin-bottom:14px}
+.jc h3{font:700 21px/1.2 var(--disp);margin:0}
+.jc .k{font:500 12px/1.4 var(--mono);color:var(--teal);text-transform:uppercase;letter-spacing:.07em;margin-top:7px}
+.jc p{margin:11px 0 0;font-size:15px;line-height:1.5;color:var(--body)}
+.jc a{margin-top:auto;display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:0 5px 0 17px;border-radius:99px;background:#F4EFE6;color:#16130E;font:700 14px var(--disp);text-decoration:none;white-space:nowrap}
+.jc p+a{margin-top:18px}
+.jc a i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--gold);font-style:normal;transition:transform .25s}
+.jc a:hover i{transform:rotate(45deg)}
+.jl li:last-child .jc{background:linear-gradient(160deg,rgba(242,182,64,.18),var(--card) 60%);border-color:rgba(242,182,64,.5)}
+.js .jl :is(.ji,.nd,.jc){opacity:0;transition:opacity .4s ease-out,transform .55s cubic-bezier(.2,.8,.3,1)}
+.js .jl .ji{transform:translateY(14px) scale(.86)}.js .jl .nd{transform:scale(.2)}.js .jl .jc{transform:translateY(26px);transition-delay:.07s}
+.js .jl .on :is(.ji,.nd,.jc),.js .jl li:focus-within :is(.ji,.nd,.jc){opacity:1;transform:none}
+@media (max-width:760px){.lw .path .b{filter:none}}
+@media (max-width:420px){.jl{gap:22px}.jl li{padding-left:64px}.jl .ji{width:50px;height:50px;border-radius:16px}.jl .ji svg{width:22px;height:22px}.jl .nd{left:15px;top:50px;width:20px;height:10px}.jc{padding:18px}}
+@media (min-width:1180px){
+ .lw{--st:24px}
+ .jl{max-width:none;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:20px}
+ .jl li{padding:calc((5 - var(--i))*var(--st)) 0 0;display:flex;flex-direction:column}
+ .jl .ji{position:relative;width:70px;height:70px;border-radius:22px;margin-left:16px}
+ .jl .nd{left:39px;top:calc((5 - var(--i))*var(--st) + 70px)}
+ .jc{margin-top:28px;flex:1;height:auto;padding:18px}
+ .jc p{font-size:14.5px}
+ .jc p+a{margin-top:auto;transform:translateY(0)}.jc p:has(+a){margin-bottom:18px}
+ .lw.pin{height:calc(300vh / var(--z,1))}
+ .lw.pin .hold{position:sticky;top:68px;height:calc(100vh / var(--z,1) - 68px);padding:clamp(16px,3.4vh,44px) 0 20px;box-sizing:border-box;display:flex;flex-direction:column}
+ .lw.pin .lin{flex:1;display:flex;flex-direction:column}
+ .lw.pin .jl{margin-block:auto}
+}
 </style>
-<section id="journey" class="hz">
- <div class="pin">
-  <div class="head">
-   <h2 class="mega" data-split>The long way</h2>
-   <p>Six chapters, from the support desk to shipping my own code. Keep scrolling to move through them.</p>
+<section id="journey" class="lw">
+ <div class="hold">
+  <svg class="path" aria-hidden="true"><path class="a"/><path class="b"/></svg>
+  <div class="lin">
+   <div class="head">
+    <h2 class="mega" data-split>The long way</h2>
+    <p>Six chapters, from the shop floor to designing and shipping my own work.</p>
+   </div>
+   <ol class="jl" id="track"></ol>
   </div>
-  <div class="jtrack" id="track"></div>
-  <div class="prog" aria-hidden="true"><i id="progbar"></i></div>
  </div>
 </section>
 
@@ -531,7 +568,7 @@ footer a{color:var(--gold);text-decoration:none}
  <img class="obj o3 icon3d" src="assets/icon-js.webp" alt="" aria-hidden="true">
  <svg class="obj o4" viewBox="0 0 120 120" aria-hidden="true"><rect x="12" y="22" width="96" height="76" rx="22" fill="#1E1C18" stroke="url(#gB)" stroke-width="5"/><path d="m46 46-14 14 14 14M74 46l14 14-14 14M64 40 56 80" stroke="#3FD1C0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
  <h2 class="mega" data-split>About</h2>
- <p class="scrolltext" id="aboutText">I'm a product designer who also builds what I design. I started out designing sneaker interfaces in Adobe XD, then learned to code them. Years in tech support at Apple taught me to start from the user's problem, and running projects and a team taught me to deliver. I'm looking for a junior product design or front-end role, in New York or remote.</p>
+ <p class="scrolltext" id="aboutText">I'm a product designer who also builds what I design. I started out designing sneaker interfaces in Adobe XD, then learned to code them. Years in tech support at Apple taught me to start from the user's problem, and working directly with clients taught me to deliver. I'm looking for a junior product design or front-end role, in New York or remote.</p>
  <div class="pillrow reveal">
   <span class="pill live">● Open to product design &amp; front-end roles</span>
   <span class="pill"><b>Based in</b> Brooklyn, NY</span>
@@ -620,16 +657,16 @@ document.getElementById('spin').innerHTML=orb.map((t,i)=>{const a=i/orb.length*2
  const ic=k?`<img src="assets/orb-${k}.webp" alt="">`:`<i class="code" aria-hidden="true">&lt;/&gt;</i>`;
  return `<span style="left:${50+r*Math.cos(a)}%;top:${50+r*Math.sin(a)}%"><em>${ic}<b>${ORB_NAME[t]||t}</b></em></span>`}).join('');
 
-/* journey chapters */
+/* journey chapters: year, kicker, title, text, icon, optional link */
 const steps=[
- ['2018','Retail floor','Apple Specialist','Helped people pick the right tech in a busy NYC store. Learned to read what someone actually needs.'],
- ['2019','The support line','Apple Technical Support','Four years of diagnosing issues by phone and explaining fixes in plain words.'],
- ['2023','Ops &amp; IT','WeWork','Front desk, member relations and on-site IT. Tested tools with ops teams and turned feedback into fixes.'],
- ['XD','Design first','Sneaker UI in Adobe XD','Designed store interfaces and shared them on Behance. That design became the seed of Ovra Studio.'],
- ['2026','Builder &amp; lead','Shopify + DMV Glass','Built a client storefront and my own theme, while running projects and a team as a partner.'],
- ['2027','Next chapter','BMCC (CUNY) · React','Computer science, React and finishing my crew scheduling case study. Coming soon.']
+ ['2018','Retail floor','Apple Specialist','Helped people pick the right tech in a busy NYC store. Learned to read what someone actually needs.','<path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/>'],
+ ['2019','The support line','Apple Technical Support','Four years of diagnosing issues by phone and explaining fixes in plain words.','<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h3v5H5a1 1 0 0 1-1-1zM20 14h-3v5h2a1 1 0 0 0 1-1z"/>'],
+ ['2023','Ops &amp; IT','WeWork','Front desk, member relations and on-site IT. Tested tools with ops teams and turned feedback into fixes.','<rect x="3.500" y="5" width="17" height="11" rx="2"/><path d="M9 20h6M12 16v4"/>'],
+ ['XD','Design first','Sneaker UI in Adobe XD','Designed store interfaces and shared them on Behance. That became the seed of Ovra Studio.','<path d="m4 20 1-4L16 5l3 3L8 19z"/><path d="m14 7 3 3"/>',['See Behance','https://www.behance.net/cordellphillip']],
+ ['2026','Builder','Shopify + EarnBrief','Built a client storefront, my own theme and a work trial prototype. Volunteered at DMV Glass with hiring and tech.','<path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.500 5.500l-3 13"/>',['See projects','#work']],
+ ['2027','Next chapter','BMCC (CUNY) · React','Computer science, React and finishing my crew scheduling case study.','<path d="M2.500 9.500 12 5l9.500 4.500L12 14z"/><path d="M6.500 11.500V16c3 2.500 8 2.500 11 0v-4.500"/>',['Let\'s talk','#contact']]
 ];
-document.getElementById('track').innerHTML=steps.map(([y,k,t,d],i)=>`<article class="chap${i===steps.length-1?' now':''}"><span class="yr">${y}</span><span class="k">${k}</span><h3>${t}</h3><p>${d}</p></article>`).join('');
+document.getElementById('track').innerHTML=steps.map(([y,k,t,d,ic,l],i)=>`<li style="--i:${i}"><span class="ji" aria-hidden="true"><svg viewBox="0 0 24 24">${ic}</svg></span><i class="nd" aria-hidden="true"></i><article class="jc"><span class="y">${y}</span><h3>${t}</h3><span class="k">${k}</span><p>${d}</p>${l?`<a href="${l[1]}"${l[1][0]==='#'?'':' target="_blank" rel="noopener"'}>${l[0]}<i aria-hidden="true">↗</i></a>`:''}</article></li>`).join('');
 
 /* marquee: real project media + lightbox */
 const media=[
@@ -642,7 +679,9 @@ const media=[
  {t:'img',src:'assets/shot-b4.jpg',ti:'Mobile-first build',s:'Wholesale · phone layouts'},
  {t:'img',src:'assets/blender-scene.jpg',ti:'Before · Blender scene',s:'Ovra storefront modelled in Blender',tag:'Before'},
  {t:'img',src:'assets/figma-wireframe.jpg',ti:'Crew scheduling wireframe',s:'Figma · dashboard layout',tag:'Wireframe'},
- {t:'img',src:'assets/figma-annotated.jpg',ti:'Annotated wireframes',s:'Crew scheduling app · manager desktop and crew mobile'}
+ {t:'img',src:'assets/figma-annotated.jpg',ti:'Annotated wireframes',s:'Crew scheduling app · manager desktop and crew mobile'},
+ {t:'img',src:'assets/earnbrief-home.jpg',ti:'EarnBrief dashboard',s:'Paid work trials · prototype with sample data'},
+ {t:'img',src:'assets/earnbrief-phone-listing.jpg',ti:'EarnBrief on a phone',s:'Public work trial · pay and hours first'}
 ];
 const brand=[['t4','CP.',''],['t6','<b>&lt;section&gt;</b><br>{% render \'hero\' %}<br><b>&lt;/section&gt;</b>','']];
 const mTile=i=>{const m=media[i];const inner=m.t==='video'?`<video src="${m.prev}" poster="${m.poster}" autoplay muted loop playsinline preload="auto" data-prev></video><span class="badge">● Playing</span>`:`<img src="${m.src}" alt="" loading="lazy" decoding="async">${m.tag?`<span class="badge">${m.tag}</span>`:''}`;
@@ -702,7 +741,7 @@ document.querySelectorAll('[data-scramble]').forEach((el,row)=>{
 });
 
 /* typed role line */
-const roles=['Product Designer','Front-End Developer','Shopify Theme Builder','Project Manager','Video Creator'];
+const roles=['Product Designer','Front-End Developer','Shopify Theme Builder','Video Creator'];
 const typed=document.getElementById('typed');
 if(typed&&!reduce){
  let r=0,n=0,del=false;
@@ -771,10 +810,26 @@ const ws=[...at.querySelectorAll('.w')];
 const cards=[...document.querySelectorAll('.scard')];
 const servEl=document.getElementById('services');
 const rows=[...document.querySelectorAll('.srow')];
-const hz=document.getElementById('journey'),track=document.getElementById('track'),bar=document.getElementById('progbar');
 const wide=()=>innerWidth>760;
 const zoom=()=>parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--z'))||1;
-const sizeHz=()=>{if(!wide()){hz.style.height='';return}const z=zoom();hz.style.height=(track.scrollWidth-innerWidth/z+innerHeight/z)+'px'};
+/* journey line: measure the path once, then draw it with the scroll */
+const jr=document.getElementById('journey'),jh=jr.querySelector('.hold'),jv=jr.querySelector('.path'),jli=[...jr.querySelectorAll('.jl li')];let lw=null;
+const lwBuild=()=>{if(lw&&!lw.row&&lw.w===innerWidth&&lw.h===jh.clientHeight)return; /* ignore the phone address bar sliding away */
+ const z=zoom(),row=innerWidth/z>=1180&&matchMedia('(min-width:1180px)').matches;
+ jr.classList.toggle('pin',false);let pin=motion&&row&&innerHeight/z>=700;if(pin){jr.classList.add('pin');const l=jr.querySelector('.lin'),k=jr.querySelector('.jl'),h=jr.querySelector('.head');if(h.offsetHeight+k.offsetHeight+30>jh.clientHeight){pin=false;jr.classList.remove('pin')}}
+ const W=jh.clientWidth,H=jh.clientHeight,at=e=>{let x=0,y=0;while(e&&e!==jh){x+=e.offsetLeft;y+=e.offsetTop;e=e.offsetParent}return[x,y]};
+ const N=jli.map(l=>{const n=l.querySelector('.nd'),[x,y]=at(n);return[x+n.offsetWidth/2,y+n.offsetHeight/2]}),e=N.length-1;let d;
+ if(row){d=`M-10 ${N[0][1]+56}C${N[0][0]*.5} ${N[0][1]+52} ${N[0][0]*.55} ${N[0][1]} ${N[0][0]} ${N[0][1]}`;N.slice(1).forEach(([x,y],k)=>{const[a,b]=N[k],w=x-a;d+=`C${a+w*.16} ${b} ${a+w*.22} ${b+12} ${a+w*.42} ${b+12}S${x-w*.24} ${y} ${x} ${y}`});const[a,b]=N[e],w=W+10-a;d+=`C${a+w*.2} ${b} ${a+w*.26} ${b+11} ${a+w*.42} ${b+11}S${W-w*.12} ${b-36} ${W+10} ${b-52}`}
+ else{d=`M${N[0][0]} ${N[0][1]-40}L${N[0][0]} ${N[0][1]}`;N.slice(1).forEach(([x,y],k)=>{const[a,b]=N[k],h=y-b;d+=`C${a+18} ${b+h*.3} ${a-18} ${y-h*.35} ${x} ${y}`});d+=`L${N[e][0]} ${N[e][1]+Math.max(20,jli[e].offsetHeight-80)}`}
+ jv.setAttribute('viewBox',`0 0 ${W} ${H}`);jv.setAttribute('width',W);jv.setAttribute('height',H);const[p,q]=jv.querySelectorAll('path');p.setAttribute('d',d);q.setAttribute('d',d);
+ const L=q.getTotalLength(),ax=row?0:1,key=row?'x':'y',F=N.map(n=>{let a=0,b=L;for(let t=0;t<18;t++){const m=(a+b)/2;q.getPointAtLength(m)[key]<n[ax]?a=m:b=m}return a/L});
+ q.style.strokeDasharray=L+' '+(L+20);lw={q,L,F,N,row,pin,e,z,w:innerWidth,h:H}};
+const lwStep=()=>{if(!lw)return;const{q,L,F,N,row,pin,e,z}=lw,H=innerHeight,R=jr.getBoundingClientRect();let f;
+ if(!motion)f=1;
+ else if(!row){const y=(H*.86-jh.getBoundingClientRect().top)/z,k=N.findIndex(n=>n[1]>y);f=k<0?F[e]+(1-F[e])*clamp((y-N[e][1])/160):k===0?F[0]*clamp((y-N[0][1]+40)/40):F[k-1]+(F[k]-F[k-1])*(y-N[k-1][1])/(N[k][1]-N[k-1][1])}
+ else if(pin){const o=68*z;f=R.top>o?F[0]*clamp((H*.55-R.top)/(H*.55-o)):F[0]+(1-F[0])*clamp((o-R.top)/((R.height-jh.getBoundingClientRect().height)*.86))}
+ else f=clamp((H*.85-jr.querySelector('.jl').getBoundingClientRect().top)/(H*.6));
+ q.style.strokeDashoffset=L*(1-f);jli.forEach((l,k)=>l.classList.toggle('on',f>=F[k]-.004))};
 const frame=()=>{
  const H=innerHeight,z=zoom();
  const r=at.getBoundingClientRect();const p=clamp((H*0.85-r.top)/(r.height+H*0.45));
@@ -783,13 +838,13 @@ const frame=()=>{
   cards.forEach((c,i)=>{const nx=cards[i+1]||servEl;if(!nx){c.style.transform='';return}const d=nx.getBoundingClientRect().top-c.getBoundingClientRect().top;const t=clamp(1-d/(H*0.7));c.style.transform=`scale(${1-t*0.06})`;c.style.filter=`brightness(${1-t*0.35})`});
   {let best=-1,bd=9;rows.forEach((el,i)=>{const b=el.getBoundingClientRect();const c=(b.top+b.height/2)/H;const d=Math.abs(c-0.5);if(d<bd){bd=d;best=i}el.style.opacity=(0.22+0.78*clamp(1-d*1.7)).toFixed(3)});rows.forEach((el,i)=>el.classList.toggle('hot',i===best&&bd<.4))}
  }
- if(wide()){const b=hz.getBoundingClientRect();const tot=b.height-H;const q=clamp(-b.top/Math.max(tot,1));const dist=track.scrollWidth-innerWidth/z;track.style.transform=`translateX(${-q*dist}px)`;bar.style.width=(q*100)+'%'}
+ lwStep();
 };
 let tick=false;
 addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(()=>{tick=false;frame()})}},{passive:true});
-addEventListener('resize',()=>{sizeHz();frame()});
-sizeHz();frame();
-document.fonts&&document.fonts.ready.then(()=>{sizeHz();frame()});
+addEventListener('resize',()=>{lwBuild();frame()});
+lwBuild();frame();
+document.fonts&&document.fonts.ready.then(()=>{lwBuild();frame()});
 
 /* contact: glowing cipher field + email decrypt */
 const cf=document.getElementById('cipher'),CH='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz0123456789#$%&*+=<>/';

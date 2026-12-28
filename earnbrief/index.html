@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EarnBrief case study · Cordell Phillip</title>
+<meta name="description" content="Product design case study: a prototype for short, paid work trials that let a small company see real work before it hires.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141311);--ink:light-dark(#16130e,#f4efe6);--mute:light-dark(#5d574c,#b5ad9f);--line:light-dark(#ddd8ce,#39352e);--orange:#cfe3cf;--lime:#b7dcbc;--yellow:#f3dc95;--dark:#14301f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,42px)}h3{font-size:clamp(22px,2.6vw,29px)}
+p{margin:0;max-width:66ch}img{display:block;width:100%;height:auto}figure{margin:0}
+figcaption{font-size:14px;color:var(--mute);margin-top:10px;line-height:1.45}
+.in{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,44px)}
+section{padding:clamp(56px,8vw,100px) 0 0}
+a{color:inherit}a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.frame{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.tag{display:inline-block;font-weight:700;font-size:14px;padding:3px 11px;border-radius:99px;background:var(--yellow);color:var(--dark);margin-bottom:10px}
+.tag.new{background:var(--lime)}
+@media (hover:hover) and (pointer:fine){html{cursor:url(../assets/cursor.png) 2 2,auto;cursor:image-set(url(../assets/cursor.png) 1x,url(../assets/cursor-2x.png) 2x) 2 2,auto}}
+</style></head><body>
+
+<style>
+.hero{background:var(--orange);color:var(--dark);padding:clamp(36px,5vw,64px) 0 0}
+.hero h1{font-size:clamp(34px,5.4vw,60px);max-width:17ch}
+.hero .lead{font-size:clamp(17px,1.7vw,20px);margin-top:18px;max-width:58ch}
+.facts{display:flex;flex-wrap:wrap;gap:14px 40px;margin:26px 0 clamp(28px,4vw,44px);padding:0}
+.facts dt{font-size:14px}.facts dd{margin:0;font-weight:700}
+.back{display:inline-block;font-weight:700;text-decoration:none;margin-bottom:22px;padding:10px 0}.back:hover{text-decoration:underline}
+.hero .shot{border-radius:16px 16px 0 0;overflow:hidden;background:#fff}
+</style>
+<header class="hero"><div class="in">
+<a class="back" href="../">← Cordell Phillip</a>
+<h1>Letting a company see real work before it hires</h1>
+<p class="lead">Many hiring tests ask people to work for free, and a résumé can't show how someone works. EarnBrief is my prototype for a fairer step: a short, paid work trial with the pay, tasks and expectations agreed before anyone starts.</p>
+<dl class="facts"><div><dt>My role</dt><dd>Concept and product design</dd></div><div><dt>Type</dt><dd>Personal concept project</dd></div><div><dt>Built with</dt><dd>HTML, CSS and JavaScript</dd></div><div><dt>Status</dt><dd>Working prototype, 2026</dd></div></dl>
+<div class="shot"><img src="img/home.webp" width="1600" height="867" alt="EarnBrief company dashboard: two work trials need attention, with cards for work in progress, invitations and money to pay, and a Do next card"></div>
+</div></header>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px 56px;margin-top:28px}
+.who h3{font-size:20px;margin-bottom:8px}.who ul{margin:0;padding-left:20px}.who li{margin:6px 0}
+</style>
+<section><div class="in">
+<h2>The problem</h2>
+<div class="two">
+<p>A small company without an HR team often hires from a résumé and a few interviews. A finished project tells them more, but setting one up means working out the tasks, the pay, the dates and what "good" looks like.</p>
+<p>The people applying carry the other half of the risk. They may give up hours of unpaid work and never hear why they weren't chosen. That's hardest on people who are new to tech and don't have the experience to list.</p>
+</div>
+</div></section>
+
+<section><div class="in">
+<h2>What I set out to do</h2>
+<div class="two who">
+<div><h3>The goals</h3><ul><li>Make a paid work trial easy for a small team to set up</li><li>Give people who are new to tech a fair first chance</li><li>Help both sides learn something from the result</li></ul></div>
+<div><h3>The rules I wouldn't bend</h3><ul><li>Every work trial is paid</li><li>No screen or activity tracking</li><li>A person makes every hiring decision</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.dec{padding-top:clamp(48px,6vw,76px)}
+.dec .txt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px 56px;margin-bottom:28px}
+.dec .txt p+p{margin-top:12px}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+@media(max-width:760px){.ba.wide{grid-template-columns:1fr}}
+.phones .frame{border-radius:24px}.phones{max-width:720px;gap:clamp(14px,4vw,48px)}
+.measure{background:var(--lime);color:var(--dark);border-radius:14px;padding:22px 24px;margin-top:24px;max-width:720px}
+.measure b{font:700 clamp(34px,5vw,48px)/1 'Space Grotesk',sans-serif;display:block;margin-bottom:6px}
+</style>
+<section><div class="in">
+<h2>Four decisions that shaped it</h2>
+
+<article class="dec">
+<div class="txt"><h3>Show the pay before asking for anything</h3><div>
+<p>A public work trial opens with the pay, the hours, the salary range and the tasks. Someone can decide if it's worth their time before they share a thing.</p>
+<p>People ask for a place with past work. The company approves up to two people, and the project starts only after both sides agree to the pay.</p>
+<p><strong>The trade-off:</strong> a company can't collect a pile of free projects. Some companies may not like that.</p></div></div>
+<div class="ba phones">
+<figure><div class="frame"><img src="img/phone-listing.webp" width="640" height="1385" loading="lazy" alt="Public work trial on a phone showing $1,200 for 14 hours, the salary range, the last day to apply and the tasks"></div><figcaption>The listing leads with the pay and hours.</figcaption></figure>
+<figure><div class="frame"><img src="img/phone-trial.webp" width="640" height="1385" loading="lazy" alt="A candidate view on a phone with six steps, the workspace and the agreed tasks"></div><figcaption>The candidate always sees which step comes next.</figcaption></figure>
+</div>
+</article>
+
+<article class="dec">
+<div class="txt"><h3>Prove the work without watching the person</h3><div>
+<p>Some hiring tools record what a candidate does on screen. I wanted people to work normally, in the tools they already use.</p>
+<p>So the proof comes from the work itself. Each thing the company agreed to judge has a link and a short explanation beside it, and the candidate says where AI helped.</p>
+<p><strong>The trade-off:</strong> no test can prove who did the work. The prototype says so, and suggests a 15-minute talk where the person explains and changes something they made.</p></div></div>
+<figure style="max-width:760px"><div class="frame"><img src="img/proof.webp" width="1184" height="1491" loading="lazy" alt="Hand-in screen: a record code, a note that AI helped with parts, and proof listed under each agreed criterion with a box for the reviewer to tick"></div><figcaption>The reviewer opens each piece of proof and ticks what they checked.</figcaption></figure>
+</article>
+
+<article class="dec">
+<div class="txt"><h3>Keep a person in charge of the decision</h3><div>
+<p>Names stay hidden until the company picks someone, so the first thing they read is the work. Nobody is scored or ranked.</p>
+<p>AI can tidy notes or help word a reply. It can't recommend who to hire, and everyone who applies gets an answer.</p></div></div>
+<figure style="max-width:860px"><div class="frame"><img src="img/request.webp" width="1588" height="776" loading="lazy" alt="A request from Applicant 2 with their answer, links to their work and buttons to approve or decline with a reason"></div><figcaption>A request shows the answer and the work first. The name appears after approval.</figcaption></figure>
+</article>
+
+<article class="dec">
+<div class="txt"><h3>Fix the word that sounded like court</h3><div>
+<p>The first version said "Trials" and "Public trials." Looking at the menu again, I realized it sounded like a legal case.</p>
+<p>I changed it to "Work trials" everywhere. About 200 places needed the new wording, and some sentences had to be rewritten so they still read naturally.</p></div></div>
+<div class="ba wide">
+<figure><span class="tag">First version</span><div class="frame"><img src="img/nav-before.webp" width="1100" height="897" loading="lazy" alt="First version: the menu and heading say Trials and Public trials"></div><figcaption>"Public trials" could be read as a court case.</figcaption></figure>
+<figure><span class="tag new">Current version</span><div class="frame"><img src="img/nav-after.webp" width="1100" height="897" loading="lazy" alt="Current version: the menu and heading say Work trials and Public work trials"></div><figcaption>"Public work trials" says what it is.</figcaption></figure>
+</div>
+</article>
+</div></section>
+
+<style>
+.flow{background:var(--yellow);color:var(--dark);margin-top:clamp(64px,9vw,110px);padding:clamp(44px,6vw,76px) 0}
+.flow ol{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:30px}
+.flow li{background:#fff;border-radius:14px;padding:18px;position:relative;line-height:1.4;font-size:16px}
+.flow li b{display:block;font:700 18px/1.2 'Space Grotesk',sans-serif;margin-bottom:6px}
+.flow li+li::before{content:"→";position:absolute;left:-25px;top:50%;transform:translateY(-50%);font-weight:700;font-size:20px;color:var(--dark)}
+.flow li.own{background:var(--dark);color:#fff}
+.flow p{margin-top:22px}
+@media(max-width:900px){.flow ol{grid-template-columns:1fr}.flow li+li::before{content:"↓";left:50%;top:-29px;transform:translateX(-50%)}}
+</style>
+<section class="flow"><div class="in">
+<h2>From job post to decision</h2>
+<ol><li><b>Share</b>The company posts one link with the pay and tasks.</li><li><b>Ask</b>People send past work, not new work.</li><li class="own"><b>Approve</b>A person picks up to two people.</li><li><b>Work</b>They agree the terms, then do a short paid project.</li><li><b>Decide</b>The company gives written feedback and pays on the agreed date.</li></ol>
+<p>The pay is owed whether or not the person is hired.</p>
+</div></section>
+
+<style>
+.fix{width:100%;border-collapse:collapse;margin-top:26px}.fix th{text-align:left;font-size:15px;color:var(--mute);padding:0 24px 10px 0}
+.fix td{border-top:1px solid var(--line);padding:16px 24px 16px 0;vertical-align:top}.fix td:first-child{width:40%;font-weight:700}
+@media(max-width:600px){.fix thead{display:none}.fix td{display:block;width:auto!important;padding:14px 0 0}.fix td+td{border:0;padding:4px 0 14px}}
+</style>
+<section><div class="in">
+<h2>Problems found while testing</h2>
+<table class="fix"><thead><tr><th>What went wrong</th><th>What changed</th></tr></thead><tbody>
+<tr><td>Switching the role on a public work trial quietly made it private</td><td>The form now keeps that choice when the role changes</td></tr>
+<tr><td>The Undo message sat behind pop-ups, so nobody could press it</td><td>It now appears inside the open pop-up</td></tr>
+<tr><td>A company could delete an approved person's draft and leave them with no answer</td><td>That person goes back on the list and still gets a reply</td></tr>
+</tbody></table>
+</div></section>
+
+<style>
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:28px 0 30px}
+.nums b{font:700 clamp(38px,6vw,68px)/1 'Space Grotesk',sans-serif;display:block;margin-bottom:8px}
+@media(max-width:640px){.nums{grid-template-columns:1fr}}
+.next{margin:14px 0 0;padding-left:20px}.next li{margin:8px 0}
+footer{background:var(--dark);color:#f4efe6;margin-top:clamp(64px,9vw,110px);padding:40px 0}footer .in{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between}
+</style>
+<section><div class="in">
+<h2>Where it stands</h2>
+<div class="nums"><div><b>12</b>role templates to start from</div><div><b>2</b>people at most in work trials for one job</div><div><b>14</b>days at most to pay after the end date</div></div>
+<p>The prototype runs in a browser with sample data. It has no real users, accounts or payments, and the companies and people on these screens are made up.</p>
+<div class="two">
+<div><h3>What I don't know yet</h3><p style="margin-top:12px">I haven't tested this with companies or candidates. I don't know if a small company would pay a finalist before making an offer, or what would stop them.</p></div>
+<div><h3>What I'd do next</h3><ul class="next"><li>Ask founders about their last hire before showing them the prototype</li><li>Watch someone set up a work trial without help</li><li>Ask people who are new to tech what would make one feel fair</li></ul></div>
+</div>
+</div></section>
+
+<footer><div class="in"><span>Cordell Phillip, product designer</span><a href="../">See more work</a></div></footer>
+</body></html>
