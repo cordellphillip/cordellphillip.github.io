@@ -161,4 +161,21 @@ footer{background:var(--dark);color:#f4efe6;margin-top:clamp(64px,9vw,110px);pad
 </div></section>
 
 <footer><div class="in"><span>Cordell Phillip, product designer</span><a href="../">See more work</a></div></footer>
+<script data-goatcounter="https://cordellphillip.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+/* count key clicks: resume, contact, case studies, profiles */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a)return;
+ var h=a.getAttribute('href')||'',n='';
+ if(/Resume\.pdf/i.test(h))n='resume-download';
+ else if(/^mailto:/i.test(h))n='email-click';
+ else if(a.id==='copy')n='email-copy';
+ else if(/(^|\/)wholesale\/?$/.test(h))n='case-study-wholesale';
+ else if(/(^|\/)earnbrief\/?$/.test(h))n='case-study-earnbrief';
+ else if(/linkedin\.com/i.test(h))n='linkedin';
+ else if(/github\.com/i.test(h))n='github';
+ else if(/behance\.net/i.test(h))n='behance';
+ else if(h==='#contact')n='contact-section';
+ if(n&&window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:n,title:a.textContent.trim().slice(0,60),event:true});
+},true);
+</script>
 </body></html>
