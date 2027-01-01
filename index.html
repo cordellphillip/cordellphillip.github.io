@@ -1335,8 +1335,10 @@ body::after{content:"";position:fixed;inset:-50%;z-index:9998;pointer-events:non
  pin.addEventListener('pointerover',function(e){hold=!!e.target.closest('.tl,a,.btn,.gt,.facts,.p1-mid,.p2-top,.p6 .hl,.p7 .hl')});
  pin.addEventListener('pointerleave',function(){hold=false});
  /* first panel: cards flip one at a time, left to right, on a fixed timeline; the mouse takes over once it moves */
+ [].forEach.call(ps[0].querySelectorAll('.p1-tiles .tl'),function(c){var t=document.createElement('span');t.className='ss-tr';t.setAttribute('aria-hidden','true');c.insertBefore(t,c.firstChild)});
  var cards=[].slice.call(ps[0].querySelectorAll('.p1-tiles .tl')),t0=0,hov=-1,engaged=false,curK=-2;
- var START=600,STEP=2100,SHOW=1650;
+ var START=1900,STEP=2100,SHOW=1650,wasAct=false;
+ function star(){if(reduce.matches)return;var box=ps[0].querySelector('.p1-tiles');if(!box)return;var z=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--z'))||1,D=[[-.46,-.4,10],[.1,.55,-6],[.46,-.4,-10]];[].forEach.call(box.querySelectorAll('.tl'),function(c,i){var d=D[i%3],sx=innerWidth*d[0]/z,sy=innerHeight*d[1]/z;c.style.setProperty('--sx',sx.toFixed(0)+'px');c.style.setProperty('--sy',sy.toFixed(0)+'px');c.style.setProperty('--rot',d[2]+'deg');c.style.setProperty('--ang',(Math.atan2(sy,sx)*180/Math.PI).toFixed(1)+'deg')});box.classList.remove('ss');void box.offsetWidth;box.classList.add('ss');clearTimeout(box._ss);box._ss=setTimeout(function(){box.classList.remove('ss')},1800)}
  var gws=[].slice.call(ps[0].querySelectorAll('.gw'));
  function setCard(k){if(k===curK)return;curK=k;cards.forEach(function(c,i){c.classList.toggle('hot',i===k);c.classList.toggle('flip',i===k)});}
  addEventListener('pointermove',function(e){if(e.pointerType!=='mouse')return;var c=e.target.closest&&e.target.closest('.p1-tiles .tl'),i=cards.indexOf(c);
@@ -1347,6 +1349,7 @@ body::after{content:"";position:fixed;inset:-50%;z-index:9998;pointer-events:non
   var hr=hs.getBoundingClientRect(),vis=hr.bottom>innerHeight*.5&&hr.top<innerHeight*.5,x0;
   if(mq.matches){x0=tr.scrollLeft/Math.max(1,tr.clientWidth)}else{var sp=hr.height-pin.getBoundingClientRect().height;x0=sp>0?Math.max(0,-hr.top/sp)*(n-1):0}
   ps[0].classList.toggle('wl',vis&&x0<.5&&!document.hidden);
+  var act=vis&&x0<.5&&!document.hidden;if(act&&!wasAct)star();wasAct=act;
   if(!vis||x0>.5||document.hidden){if(t0||engaged){t0=0;engaged=false;hov=-1;setCard(-1)}return}
   if(engaged)return;
   var now=performance.now();if(!t0)t0=now;var e=now-t0-START,k=-1;
@@ -1561,6 +1564,27 @@ footer.ft-bot a:hover{color:var(--gold)}
  .spin .pl.cmt .pl-at em b{display:inline!important;font-size:9px!important}
  .orb-note{padding:0 8px}
 }
+/* hero cards streak in like shooting stars on load and whenever the first screen comes back into view */
+.hp .p1-tiles .tl{opacity:1;transform:none}
+.p1-tiles .ss-tr{position:absolute;left:50%;top:50%;width:min(70vw,900px);height:3px;margin-top:-1.5px;transform-origin:0 50%;pointer-events:none;opacity:0;border-radius:2px;background:linear-gradient(90deg,#fff8e6,rgba(255,214,120,.9) 14%,rgba(242,182,64,.45) 45%,rgba(242,182,64,0) 85%);filter:drop-shadow(0 0 8px rgba(242,182,64,.95))}
+.p1-tiles .ss-tr::before{content:"";position:absolute;left:0;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:radial-gradient(circle,#fff 0,#ffe9b0 30%,rgba(242,182,64,0) 70%)}
+.p1-tiles.ss .fi{animation:ssFly 1.35s linear backwards}
+.p1-tiles.ss .face{transition:none!important;animation:ssGlow 1.35s ease-out backwards}
+.p1-tiles.ss .tl:nth-child(2) .face{animation-delay:.16s}.p1-tiles.ss .tl:nth-child(3) .face{animation-delay:.32s}
+.p1-tiles.ss .ss-tr{animation:ssTrail 1s cubic-bezier(.16,.84,.3,1) backwards}
+.p1-tiles.ss .tl:nth-child(2) .fi,.p1-tiles.ss .tl:nth-child(2) .ss-tr{animation-delay:.16s}
+.p1-tiles.ss .tl:nth-child(3) .fi,.p1-tiles.ss .tl:nth-child(3) .ss-tr{animation-delay:.32s}
+@keyframes ssFly{0%{opacity:0;translate:var(--sx,420px) var(--sy,-300px);rotate:var(--rot,-10deg);scale:.5;animation-timing-function:cubic-bezier(.2,.75,.35,1)}
+ 10%{opacity:1}
+ 52%{translate:calc(var(--sx,420px) * -.075) calc(var(--sy,-300px) * -.075);rotate:calc(var(--rot,-10deg) * -.35);scale:1.05;animation-timing-function:cubic-bezier(.45,0,.3,1)}
+ 78%{translate:calc(var(--sx,420px) * .018) calc(var(--sy,-300px) * .018);rotate:calc(var(--rot,-10deg) * .1);scale:.99;animation-timing-function:cubic-bezier(.45,0,.4,1)}
+ 100%{translate:0 0;rotate:0deg;scale:1}}
+@keyframes ssGlow{0%{filter:blur(5px) brightness(1.9)}45%{filter:blur(0) brightness(1.2)}100%{filter:none}}
+@keyframes ssTrail{0%{opacity:0;translate:var(--sx,420px) var(--sy,-300px);transform:rotate(var(--ang,-35deg)) scaleX(.2)}
+ 10%{opacity:1;transform:rotate(var(--ang,-35deg)) scaleX(1)}
+ 62%{opacity:.9;translate:0 0;transform:rotate(var(--ang,-35deg)) scaleX(.55)}
+ 100%{opacity:0;translate:0 0;transform:rotate(var(--ang,-35deg)) scaleX(0)}}
+@media (prefers-reduced-motion:reduce){.p1-tiles.ss .fi,.p1-tiles.ss .face,.p1-tiles.ss .ss-tr{animation:none}}
 @keyframes sunRays{to{transform:rotate(360deg)}}
 @container (max-width:430px){.orbit .zt{font-size:18px}}
 @media (prefers-reduced-motion:reduce){.orbit .core::before{animation:none}}
